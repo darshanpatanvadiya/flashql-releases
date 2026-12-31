@@ -34,3 +34,7 @@ Connections, history and snippets stay on your computer. Passwords are kept in W
 ## Problems and ideas
 
 [Open an issue](https://github.com/darshanpatanvadiya/flashql-releases/issues). Please leave out server names, passwords and real data: issues are public.
+
+## Support FlashQL
+
+I build FlashQL on my own. If it saves you time, you can **[buy me a coffee](https://buymeacoffee.com/darshanpatanvadiya)**. A star on this page helps too: it helps others find FlashQL.
